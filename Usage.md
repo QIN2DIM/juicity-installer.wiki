@@ -39,3 +39,9 @@
 3. 刷新服务配置：`juicy install -d YOUR_DOMAIN`
 
    初次部署成功再次执行 `install` 命令时会跳过证书安装步骤，相当于仅重置了 `uuid`, `password`, `server` 等必选字段。
+
+## Client
+
+### NekoRay
+
+使用 [NekoRay](https://github.com/MatsuriDayo/nekoray)，[下载](https://github.com/MatsuriDayo/nekoray/releases) 适用于你操作系统的最新版的客户端软件，添加自定义代理核心 `juicity`。

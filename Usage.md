@@ -16,7 +16,7 @@
 
 2. **Remove loads**
 
-   这个指令会移除与 `tuic-server` 有关的一切依赖。需要注意的是，你必须指明与 `tuic-server` 绑定的域名才能安全卸载证书。
+   这个指令会移除与 `juicity-server` 有关的一切依赖。需要注意的是，你必须指明与 `juicity-server` 绑定的域名才能安全卸载证书。
 
    ```shell
    python3 <(curl -fsSL https://ros.services/juicy.py) remove

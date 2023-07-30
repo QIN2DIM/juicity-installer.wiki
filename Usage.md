@@ -44,4 +44,4 @@
 
 ### NekoRay
 
-使用 [NekoRay](https://github.com/MatsuriDayo/nekoray)，[下载](https://github.com/MatsuriDayo/nekoray/releases) 适用于你操作系统的最新版的客户端软件，添加自定义代理核心 `juicity`。
+[下载](https://github.com/MatsuriDayo/nekoray/releases) 适用于你操作系统的最新版的客户端软件，添加自定义代理核心 `juicity`。

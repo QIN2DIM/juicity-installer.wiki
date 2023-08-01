@@ -24,21 +24,22 @@
 
 ## Advanced
 
-初次部署成功后，你可以在下次会话中使用别名 `juicy` 唤起脚本，例如：
+初次部署成功后，你可以使用别名 `juicy` 唤起脚本，例如：
 
 1. 移除负载：`juicy remove -d YOUR_DOMAIN`
 
 2. 查看客户端配置：`juicy check`
 
-   可以通过添加可选字段过滤输出，例如 `--nekoray`, `--clash`。CLI可以识别任意长度的命名空间（与 docker CLI 操作镜像 ID 类似）
+   可以通过添加可选字段过滤输出，例如 `--nekoray`。CLI可以识别任意长度的命名空间（与 docker CLI 操作镜像 ID 类似）
     - `juicy check --neko` 等价于 `juicy check --nekoray`
-    - `juicy check --clash`
   
 
 
 3. 刷新服务配置：`juicy install -d YOUR_DOMAIN`
 
-   初次部署成功再次执行 `install` 命令时会跳过证书安装步骤，相当于仅重置了 `uuid`, `password`, `server` 等必选字段。
+   初次部署成功再次执行 `install` 命令时会跳过证书安装步骤，相当于仅重置了 `uuid`, `password`, `server(listen-port)` 等必选字段。
+
+4. 其他指令：`juicy help`
 
 ## Client
 

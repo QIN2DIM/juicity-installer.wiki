@@ -39,6 +39,7 @@
 
    初次部署成功再次执行 `install` 命令时会跳过证书安装步骤，相当于仅重置了 `uuid`, `password`, `server(listen-port)` 等必选字段。
 
+
 4. 其他指令：`juicy help`
 
 ## Client
